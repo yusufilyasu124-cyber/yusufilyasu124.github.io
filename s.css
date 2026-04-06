@@ -1,0 +1,15 @@
+h4 , h6 {
+    text-align: center;
+    font-size: 40px;
+    color: rgb(96, 22, 165);
+}
+button{
+    color: rgb(96, 22, 165);
+    font-size: 50px;
+    border-radius: 10px;
+}
+body{
+    background-color: rgb(205, 164, 243);
+    text-align: center;
+}
+
